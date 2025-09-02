@@ -1,0 +1,83 @@
+/* Reset CSS*/
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    
+}
+body {
+    background-image: url(https://images.alphacoders.com/112/thumb-1920-1123121.png);
+    background-size: 100% 100%;
+    color: #fafafa;
+  
+     
+       
+}
+
+body section#apresentacao div#cabecalho{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    min-height: 50vh;
+    margin: 2rem;
+    font-size: 2rem;
+    
+}
+body section#apresentacao img{
+    border-radius: 100px;
+    
+}
+body section#apresentacao p{
+    font-size: 15px;
+
+}
+
+body section#competencias {
+    display: flex;
+    justify-content:center;
+    gap: 3rem;
+
+    
+
+}
+
+body section#competencias ul li{
+    font-size: 15px;
+}
+
+body section#competencias div.softskills{
+    font-size: 25px;
+    
+}
+
+body section#competencias div.hardskills{
+    font-size: 25px;
+}
+
+body section#competencias div.languages{
+    font-size: 25px;
+}
+
+body section#socials {  
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    gap: 5rem;
+
+}
+
+body section#certificates {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+body section#certificates div.certificados a{
+    color: #FAFAFA;
+    text-decoration: none;
+    font-size: 20px;
+}
